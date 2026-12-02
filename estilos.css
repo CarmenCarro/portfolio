@@ -4,6 +4,7 @@
   --color-texto: #242424;
   --color-secundario: #5d625e;
   --color-acento: #315c50;
+  --color-primario: #63497f;
   --color-acento-claro: #e2ebe5;
   --color-borde: #d9ded9;
   --ancho-contenido: 1080px;
@@ -138,6 +139,9 @@ a:focus {
     font-size: 1.5rem;
     line-height: 1.3;
     color: var(--color-texto);
+}
+#titulo-principal {
+    color: var(--color-primario);
 }
 /* Proyectos */
 #proyectos {
