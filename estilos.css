@@ -108,7 +108,24 @@ main > section:first-child p {
   color: var(--color-secundario);
   font-size: 1.15rem;
 }
+a:focus {
+    top: 16px;
+    outline: 2px solid #315c50;
+    border: 2px solid #ffffff;
+    text-decoration: none;
+    padding: 8px;
+}
 /* Navegación */
+.saltar {
+    position: absolute;
+    top: -100px;
+    left: 16px;
+    background-color: #315c50;
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    z-index: 1000;
+}
  a.inicio {
     color: var(--color-acento);
 }
