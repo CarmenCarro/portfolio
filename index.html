@@ -1,29 +1,69 @@
 <!DOCTYPE html>
-<html lang="es-mx">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Carmen Carro</title>
-    <link rel="stylesheet" href="estilos.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Consultoría en accesibilidad digital, diseño de información y experiencia de usuario.">
+  <title>Portfolio Carmen Carro</title>
 </head>
 <body>
-    <nav></nav>
-    <main>
-        <section>
-            <h1>Portfolio Carmen Carro</h1>
-            <p>Diseño sistemas digitales de información para servicios complejos.</p>
-            <p></p>
-        </section>
+  <header>
+    <a href="#inicio" aria-label="Ir al inicio">Nombre Apellido</a>
 
-        <section>
-            <h2>Proyectos:</h2>
-            <ul>
-                <li>Sistema de registro de personas desaparecidas</li>
-                <li>Sisdai</li>
-                <li>Rizoma</li>
-            </ul>
-        </section>
-    </main>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section aria-labelledby="titulo-principal">
+      <h1 id="titulo-principal">Carmen Carro</h1>
+      <p>Diseñadora de información y consultora en accesibilidad digital. </p>
+      <p>
+        Me especializo en diseñar y mejorar productos digitales mediante la integración de criterios de accesibilidad, diseño centrado en las personas y visualización de información. Me interesa transformar entornos digitales para que sean más accesibles, comprensibles y fáciles de usar.
+      </p>
+    </section>
+
+    <section id="proyectos" aria-labelledby="titulo-proyectos">
+      <h2 id="titulo-proyectos">Proyectos</h2>
+
+      <article>
+        <h3>Sistema de registro de personas desaparecidas</h3>
+        <p>
+          Investigación y diseño de un sistema para el registro y búsqueda de personas desaparecidas.
+        </p>
+      </article>
+
+      <article>
+        <h3>Sisdai: sistema de diseño y accesibilidad</h3>
+        <p>
+          Sistema de diseño enfocado en la accesibilidad para la divulgación de la ciencia a través de los Ecosistemas Nacionales Informáticos (ENI).
+        </p>
+      </article>
+
+      <article>
+        <h3>Rizoma</h3>
+        <p>
+          Propuesta de rediseño del Currículum Vitae Único (CVU) utilizado para procesos relacionados con apoyos a la investigación y becas.
+        </p>
+      </article>
+
+    </section>
+
+    <section id="contacto" aria-labelledby="titulo-contacto">
+      <h2 id="titulo-contacto">Contacto</h2>
+      <a href="#">Linkedin</a>
+      <a href="#">Behance</a>
+      <a href="">Dribbble</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; Carmen Carro 2026 </p>
+  </footer>
 </body>
 </html>
