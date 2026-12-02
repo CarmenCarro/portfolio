@@ -23,7 +23,7 @@
 <body>
     <a class="saltar" href="#inicio" >Saltar a contenido principal</a>
   <header>
-    <a class="inicio" href="#inicio" aria-label="Ir al inicio">Carmen Carro</a>
+    <a class="inicio" href="#inicio">Carmen Carro</a>
 
     <div class="header-derecha">
       <nav aria-label="Navegación principal">
@@ -34,7 +34,7 @@
         </ul>
       </nav>
 
-      <button type="button" id="toggle-tema" class="toggle-tema" aria-pressed="false" aria-label="Cambiar a modo oscuro">
+      <button type="button" id="toggle-tema" class="toggle-tema" aria-pressed="false" aria-label="Modo oscuro">
         <svg class="icono-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
           <circle cx="12" cy="12" r="4"></circle>
           <line x1="12" y1="2" x2="12" y2="4"></line>
@@ -54,21 +54,18 @@
   </header>
 
   <main id="inicio">
-    <section aria-labelledby="titulo-principal">
-        <p class="titles">Diseñadora de información | Consultora en accesibilidad digital </p>
-      <p>
-        <h1 id="titulo-principal">Carmen Carro</h1>
-        <p class="text-big">Diseño sistemas digitales para información y servicios complejos.</p>
-        <p>Me especializo en diseñar y mejorar productos digitales mediante la integración de criterios de accesibilidad, diseño centrado en las personas y visualización de información. 
-      </p>
-
+    <section id="sobre-mi" aria-labelledby="titulo-principal">
+      <p class="titles">Diseñadora de información | Consultora en accesibilidad digital </p>
+      <h1 id="titulo-principal">Carmen Carro</h1>
+      <p class="text-big">Diseño sistemas digitales para información y servicios complejos.</p>
+      <p>Me especializo en diseñar y mejorar productos digitales mediante la integración de criterios de accesibilidad, diseño centrado en las personas y visualización de información.</p>
     </section>
 
     <section id="proyectos" aria-labelledby="titulo-proyectos">
       <h2 id="titulo-proyectos">Proyectos</h2>
 
       <article>
-        <img src="imagenes/sur.png">
+        <img src="imagenes/sur.png" alt="Tablero de trabajo con diagramas de flujo, fichas de registro y notas adhesivas del sistema de registro de personas desaparecidas">
         <h3>Sistema de registro de personas desaparecidas</h3>
         <p>
           Investigación y diseño de un sistema para el registro y búsqueda de personas desaparecidas.
@@ -76,7 +73,7 @@
       </article>
 
       <article>
-        <img src="imagenes/sisdai.png">
+        <img src="imagenes/sisdai.png" alt="Páginas del sistema de diseño SISDAI con colores, tipografía, componentes, contraste y lista de comprobación de accesibilidad">
         <h3>Sisdai: sistema de diseño y accesibilidad</h3>
         <p>
           Sistema de diseño enfocado en la accesibilidad para la divulgación de la ciencia a través de los Ecosistemas Nacionales Informáticos (ENI).
@@ -84,7 +81,7 @@
       </article>
 
       <article>
-        <img src="imagenes/rizoma.png">
+        <img src="imagenes/rizoma.png" alt="Mapas de navegación, arquitectura de información y pantallas del sistema académico Rizoma">
         <h3>Rizoma</h3>
         <p>
           Propuesta de rediseño del Currículum Vitae Único (CVU) utilizado para procesos relacionados con apoyos a la investigación y becas.
@@ -95,9 +92,9 @@
 
     <section id="contacto" aria-labelledby="titulo-contacto">
       <h2 id="titulo-contacto">Contacto</h2>
-      <a href="#">Linkedin</a>
-      <a href="#">Behance</a>
-      <a href="">Dribbble</a>
+      <a href="https://www.linkedin.com/in/carmencarro/">Linkedin</a>
+      <a href="https://www.behance.net/carmencarro">Behance</a>
+      <a href="https://dribbble.com/CarmenCarro">Dribbble</a>
     </section>
   </main>
 

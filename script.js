@@ -19,7 +19,6 @@
     if (!boton) return;
     var esOscuro = tema === 'dark';
     boton.setAttribute('aria-pressed', String(esOscuro));
-    boton.setAttribute('aria-label', esOscuro ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro');
   }
 
   function aplicarTema(tema, guardarPreferencia) {

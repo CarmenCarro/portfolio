@@ -19,7 +19,7 @@ The theme is spread across three files. Change them together.
 
 - **`estilos.css`**: all colors are CSS custom properties. `:root` defines the light palette and `[data-theme="dark"]` overrides the same variables. Components must use `var(--color-...)`, never hardcoded hex values. Adding a color means adding it to both blocks.
 - **`index.html` `<head>`**: an inline script runs before the stylesheet loads. It sets `data-theme` on `<html>` from `localStorage` (key `tema`), falling back to `prefers-color-scheme`. Keep it inline and before the CSS link so the page does not flash the wrong theme on load.
-- **`script.js`**: wires the `#toggle-tema` button, which flips `data-theme`, saves the choice to `localStorage`, and updates `aria-pressed` and `aria-label`. It also listens for OS preference changes, but only applies them while the user has not saved a manual choice.
+- **`script.js`**: wires the `#toggle-tema` button, which flips `data-theme`, saves the choice to `localStorage`, and updates `aria-pressed`. The label stays fixed ("Modo oscuro"). It also listens for OS preference changes, but only applies them while the user has not saved a manual choice.
 
 The toggle icons (sun and moon SVGs) are shown or hidden by CSS selectors on `[data-theme="dark"]`. The script does not touch them.
 
