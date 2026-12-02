@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Consultoría en accesibilidad digital, diseño de información y experiencia de usuario.">
   <title>Portfolio Carmen Carro</title>
+  <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
   <header>
-    <a href="#inicio" aria-label="Ir al inicio">Nombre Apellido</a>
+    <a class="inicio" href="#inicio" aria-label="Ir al inicio">Carmen Carro</a>
 
     <nav aria-label="Navegación principal">
       <ul>
@@ -21,17 +22,20 @@
 
   <main id="inicio">
     <section aria-labelledby="titulo-principal">
-      <h1 id="titulo-principal">Carmen Carro</h1>
-      <p>Diseñadora de información y consultora en accesibilidad digital. </p>
+        <p class="titles">Diseñadora de información | Consultora en accesibilidad digital. </p>
       <p>
-        Me especializo en diseñar y mejorar productos digitales mediante la integración de criterios de accesibilidad, diseño centrado en las personas y visualización de información. Me interesa transformar entornos digitales para que sean más accesibles, comprensibles y fáciles de usar.
+        <h1 id="titulo-principal">Carmen Carro</h1>
+        <p class="text-big">Diseño sistemas digitales para información y servicios complejos.</p>
+        <p>Me especializo en diseñar y mejorar productos digitales mediante la integración de criterios de accesibilidad, diseño centrado en las personas y visualización de información. 
       </p>
+
     </section>
 
     <section id="proyectos" aria-labelledby="titulo-proyectos">
       <h2 id="titulo-proyectos">Proyectos</h2>
 
       <article>
+        <img src="imagenes/sur.png">
         <h3>Sistema de registro de personas desaparecidas</h3>
         <p>
           Investigación y diseño de un sistema para el registro y búsqueda de personas desaparecidas.
@@ -39,6 +43,7 @@
       </article>
 
       <article>
+        <img src="imagenes/sisdai.png">
         <h3>Sisdai: sistema de diseño y accesibilidad</h3>
         <p>
           Sistema de diseño enfocado en la accesibilidad para la divulgación de la ciencia a través de los Ecosistemas Nacionales Informáticos (ENI).
@@ -46,6 +51,7 @@
       </article>
 
       <article>
+        <img src="imagenes/rizoma.png">
         <h3>Rizoma</h3>
         <p>
           Propuesta de rediseño del Currículum Vitae Único (CVU) utilizado para procesos relacionados con apoyos a la investigación y becas.
